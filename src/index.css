@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-midnight: #050b16;
+  --color-gold: #d9b468;
+  --color-gold-bright: #f2d591;
+  --color-ivory: #f7f1e3;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-midnight);
+    color: var(--color-ivory);
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overscroll-behavior: none;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: var(--color-midnight);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.gold-text-glow {
+  text-shadow:
+    0 2px 18px rgba(217, 180, 104, 0.38),
+    0 1px 4px rgba(5, 11, 22, 0.9);
+}
+
+.soft-cinematic-shadow {
+  text-shadow:
+    0 2px 14px rgba(4, 8, 16, 0.92),
+    0 1px 3px rgba(0, 0, 0, 0.95);
+}
+
+@keyframes gentle-drift {
+  0%, 100% {
+    transform: translateY(0px);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(7px);
+    opacity: 1;
+  }
+}
+
+.animate-scroll-cue {
+  animation: gentle-drift 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scroll-cue {
+    animation: none;
+  }
+}
+
+/* Custom subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #050b16;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 180, 104, 0.32);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 180, 104, 0.58);
+}

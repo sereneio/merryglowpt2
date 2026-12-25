@@ -1,0 +1,6 @@
+{
+  "name": "The Christmas Journey",
+  "description": "An immersive 3D cinematic Christmas wishing experience guiding visitors through a snowy Gothic cathedral to the Nativity of Jesus Christ and a grand glowing Christmas tree.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
